@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>French Verb Wheel</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>French Verb Wheel</h1>
+
+    <section class="controls">
+      <label>Mode:
+        <select id="mode">
+          <option value="practice">Practice</option>
+          <option value="study">Study</option>
+        </select>
+      </label>
+
+      <label>Verb Group:
+        <select id="groupFilter">
+          <option value="all">All</option>
+          <option value="er">-er</option>
+          <option value="ir">-ir</option>
+          <option value="re">-re</option>
+          <option value="irregular">Irregular</option>
+        </select>
+      </label>
+
+      <label>
+        <input type="checkbox" id="showEnglish" checked>
+        Show English Translation
+      </label>
+    </section>
+
+    <section id="practiceSection">
+      <button id="generateBtn">Generate Prompt</button>
+      <div class="card">
+        <p id="prompt"></p>
+        <button id="revealBtn">Reveal Answer</button>
+        <p id="answer"></p>
+      </div>
+    </section>
+
+    <section id="studySection" class="hidden">
+      <select id="verbSelect"></select>
+      <select id="tenseSelect"></select>
+      <div id="studyOutput"></div>
+    </section>
+  </div>
+
+  <script src="verbs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
